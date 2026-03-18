@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|c:\\source\\gmin_sgb_versionup\\gmin_sgb_mobile\\gminpda_sgb\\factpda\\factpda\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|solutionrelative:factpda\\factpda\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|c:\\source\\gmin_sgb_versionup\\gmin_sgb_mobile\\gminpda_sgb\\factpda\\factpda\\views\\loginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|solutionrelative:factpda\\factpda\\views\\loginpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|c:\\source\\gmin_sgb_versionup\\gmin_sgb_mobile\\gminpda_sgb\\factpda\\factpda\\utils\\globalvar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|solutionrelative:factpda\\factpda\\utils\\globalvar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{7f40df72-066b-4810-a08b-c0fbed76c948}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\FactPDA\\FactPDA\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "FactPDA\\FactPDA\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\FactPDA\\FactPDA\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "FactPDA\\FactPDA\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:58:18.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\FactPDA\\FactPDA\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "FactPDA\\FactPDA\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\FactPDA\\FactPDA\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "FactPDA\\FactPDA\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-18T07:58:15.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GlobalVar.cs",
+              "DocumentMoniker": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\FactPDA\\FactPDA\\Utils\\GlobalVar.cs",
+              "RelativeDocumentMoniker": "FactPDA\\FactPDA\\Utils\\GlobalVar.cs",
+              "ToolTip": "C:\\source\\GMIN_SGB_VersionUp\\GMIN_SGB_MOBILE\\GMINPDA_SGB\\FactPDA\\FactPDA\\Utils\\GlobalVar.cs",
+              "RelativeToolTip": "FactPDA\\FactPDA\\Utils\\GlobalVar.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAwHsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:44:33.339Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

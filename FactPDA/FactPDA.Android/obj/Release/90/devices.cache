@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Devices>
+  <Device id="R3CT201R16V">
+    <ResultingAbi></ResultingAbi>
+    <SdkVersion>34</SdkVersion>
+  </Device>
+  <Device id="R54M8036AZJ">
+    <ResultingAbi>armeabi-v7a</ResultingAbi>
+    <SdkVersion>32</SdkVersion>
+  </Device>
+</Devices>
